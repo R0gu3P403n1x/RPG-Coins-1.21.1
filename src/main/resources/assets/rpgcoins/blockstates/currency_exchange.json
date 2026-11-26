@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "rpgcoins:block/currency_exchange"
+    },
+    "facing=east": {
+      "model": "rpgcoins:block/currency_exchange",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "rpgcoins:block/currency_exchange",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "rpgcoins:block/currency_exchange",
+      "y": 270
+    }
+  }
+}

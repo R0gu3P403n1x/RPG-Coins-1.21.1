@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "rpgcoins:block/gold_block"
+    }
+  }
+}
