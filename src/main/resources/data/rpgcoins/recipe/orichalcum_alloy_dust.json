@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:mithral_dust" },
+    { "item": "rpgcoins:mithral_dust" },
+    { "item": "rpgcoins:mithral_dust" },
+    { "item": "rpgcoins:mithral_dust" }
+  ],
+  "result": {
+    "id": "rpgcoins:orichalcum_alloy_dust",
+    "count": 1
+  }
+}

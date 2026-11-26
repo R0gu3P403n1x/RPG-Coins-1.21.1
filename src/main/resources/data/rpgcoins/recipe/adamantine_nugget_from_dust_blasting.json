@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
+  "ingredient": {
+    "item": "rpgcoins:adamantine_dust"
+  },
+  "result": {
+    "id": "rpgcoins:adamantine_nugget",
+    "count": 1
+  }
+}

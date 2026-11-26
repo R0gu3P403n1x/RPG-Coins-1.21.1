@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "rpgcoins:copper_dust"
+  },
+  "result": {
+    "id": "rpgcoins:copper_nugget",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "rpgcoins:silver_ore",
+    "rpgcoins:platinum_ore",
+    "rpgcoins:mithral_ore",
+    "rpgcoins:adamantine_ore",
+    "rpgcoins:copper_block",
+    "rpgcoins:silver_block",
+    "rpgcoins:gold_block",
+    "rpgcoins:platinum_block",
+    "rpgcoins:mithral_block",
+    "rpgcoins:adamantine_block",
+    "rpgcoins:orichalcum_block",
+    "rpgcoins:currency_exchange",
+    "rpgcoins:coin_mint_sc",
+    "rpgcoins:coin_mint_gc",
+    "rpgcoins:coin_mint_pc",
+    "rpgcoins:coin_mint_mc",
+    "rpgcoins:coin_mint_ec",
+    "rpgcoins:coin_mint_ac",
+    "rpgcoins:coin_mint_oc"
+  ]
+}

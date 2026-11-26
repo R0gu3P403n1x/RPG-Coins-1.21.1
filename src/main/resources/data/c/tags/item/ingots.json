@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "rpgcoins:copper_ingot",
+    "rpgcoins:silver_ingot",
+    "rpgcoins:gold_ingot",
+    "rpgcoins:platinum_ingot",
+    "rpgcoins:mithral_ingot",
+    "rpgcoins:adamantine_ingot",
+    "rpgcoins:orichalcum_ingot"
+  ]
+}
