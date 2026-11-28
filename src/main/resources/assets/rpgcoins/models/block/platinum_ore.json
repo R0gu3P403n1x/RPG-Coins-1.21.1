@@ -1,5 +1,6 @@
 {
   "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout_mipped",
   "textures": {
     "particle": "rpgcoins:block/ore_base",
     "all": "rpgcoins:block/ore_base"

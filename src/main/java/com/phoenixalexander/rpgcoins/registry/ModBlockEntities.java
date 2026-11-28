@@ -3,6 +3,7 @@ package com.phoenixalexander.rpgcoins.registry;
 import com.phoenixalexander.rpgcoins.RPGCoins;
 import com.phoenixalexander.rpgcoins.block.CoinMintBlockEntity;
 import com.phoenixalexander.rpgcoins.block.CurrencyExchangeBlockEntity;
+import com.phoenixalexander.rpgcoins.block.StrataOreBlockEntity;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -30,5 +31,11 @@ public final class ModBlockEntities {
             BLOCK_ENTITIES.register("currency_exchange", () -> BlockEntityType.Builder.of(
                     CurrencyExchangeBlockEntity::new,
                     ModBlocks.CURRENCY_EXCHANGE.get()
+            ).build(null));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<StrataOreBlockEntity>> STRATA_ORE_BE =
+            BLOCK_ENTITIES.register("strata_ore", () -> BlockEntityType.Builder.of(
+                    StrataOreBlockEntity::new,
+                    ModBlocks.ORES.values().stream().map(holder -> holder.get()).toArray(net.minecraft.world.level.block.Block[]::new)
             ).build(null));
 }

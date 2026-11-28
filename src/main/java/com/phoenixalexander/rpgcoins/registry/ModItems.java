@@ -39,6 +39,7 @@ public final class ModItems {
 
     public static final DeferredItem<BlockItem> CURRENCY_EXCHANGE_ITEM =
             registerBlockItem(ModBlocks.CURRENCY_EXCHANGE);
+    public static final DeferredItem<BlockItem> COIN_MINT_CC_ITEM = registerBlockItem(ModBlocks.COIN_MINT_CC);
     public static final DeferredItem<BlockItem> COIN_MINT_SC_ITEM = registerBlockItem(ModBlocks.COIN_MINT_SC);
     public static final DeferredItem<BlockItem> COIN_MINT_GC_ITEM = registerBlockItem(ModBlocks.COIN_MINT_GC);
     public static final DeferredItem<BlockItem> COIN_MINT_PC_ITEM = registerBlockItem(ModBlocks.COIN_MINT_PC);
@@ -58,6 +59,7 @@ public final class ModItems {
                         DUSTS.values().forEach(item -> output.accept(item.get()));
                         output.accept(ORICHALCUM_ALLOY_DUST.get());
                         output.accept(CURRENCY_EXCHANGE_ITEM.get());
+                        output.accept(COIN_MINT_CC_ITEM.get());
                         output.accept(COIN_MINT_SC_ITEM.get());
                         output.accept(COIN_MINT_GC_ITEM.get());
                         output.accept(COIN_MINT_PC_ITEM.get());

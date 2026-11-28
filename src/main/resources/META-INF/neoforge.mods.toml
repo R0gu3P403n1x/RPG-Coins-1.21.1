@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "rpgcoins"
+version = "1.0.1"
+displayName = "RPG Coins"
+authors = "Phoenix Alexander"
+description = '''Tiered coinage, minting, currency exchange, and RPG economy integration for Minecraft.'''
+
+[[dependencies.rpgcoins]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rpgcoins]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

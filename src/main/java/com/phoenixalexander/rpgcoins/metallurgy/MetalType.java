@@ -6,8 +6,8 @@ public enum MetalType {
     GOLD("gold", 0xFFFAD02C, SmeltingTier.FURNACE, true, false),
     PLATINUM("platinum", 0xFFE5E4E2, SmeltingTier.BLAST_FURNACE, true, false),
     MITHRAL("mithral", 0xFF7FD8FF, SmeltingTier.NETHER_TIER, true, false),
-    ADAMANTINE("adamantine", 0xFF9B4F6E, SmeltingTier.BLAST_FURNACE, true, false),
-    ORICHALCUM("orichalcum", 0xFFFF8C24, SmeltingTier.BLAST_FURNACE, false, true);
+    ADAMANTINE("adamantine", 0xFF6B425E, SmeltingTier.BLAST_FURNACE, true, false),
+    ORICHALCUM("orichalcum", 0xFF588A84, SmeltingTier.BLAST_FURNACE, false, true);
 
     private final String id;
     private final int tintColor;

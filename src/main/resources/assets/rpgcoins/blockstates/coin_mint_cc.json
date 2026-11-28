@@ -1,19 +1,7 @@
 {
   "variants": {
-    "facing=north": {
+    "": {
       "model": "rpgcoins:block/coin_mint_cc"
-    },
-    "facing=east": {
-      "model": "rpgcoins:block/coin_mint_cc",
-      "y": 90
-    },
-    "facing=south": {
-      "model": "rpgcoins:block/coin_mint_cc",
-      "y": 180
-    },
-    "facing=west": {
-      "model": "rpgcoins:block/coin_mint_cc",
-      "y": 270
     }
   }
 }

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "rpgcoins:block/exchange_front",
+    "down": "rpgcoins:block/exchange_bottom",
+    "up": "rpgcoins:block/exchange_top",
+    "north": "rpgcoins:block/exchange_front",
+    "south": "rpgcoins:block/exchange_back",
+    "west": "rpgcoins:block/exchange_back",
+    "east": "rpgcoins:block/exchange_back"
+  }
+}

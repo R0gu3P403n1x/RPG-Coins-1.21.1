@@ -3,6 +3,7 @@ package com.phoenixalexander.rpgcoins;
 import com.mojang.logging.LogUtils;
 import com.phoenixalexander.rpgcoins.registry.ModBlockEntities;
 import com.phoenixalexander.rpgcoins.registry.ModBlocks;
+import com.phoenixalexander.rpgcoins.registry.ModDataComponents;
 import com.phoenixalexander.rpgcoins.registry.ModItems;
 import com.phoenixalexander.rpgcoins.registry.ModLootModifiers;
 import com.phoenixalexander.rpgcoins.registry.ModMenus;
@@ -22,6 +23,7 @@ public class RPGCoins {
 
     public RPGCoins(IEventBus modEventBus, ModContainer modContainer) {
         ModTags.init();
+        ModDataComponents.DATA_COMPONENTS.register(modEventBus);
         ModBlocks.BLOCKS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
         ModItems.CREATIVE_MODE_TABS.register(modEventBus);

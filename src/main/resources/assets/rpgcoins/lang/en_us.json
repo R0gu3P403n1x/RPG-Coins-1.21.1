@@ -56,6 +56,7 @@
   "block.rpgcoins.orichalcum_block": "Block of Orichalcum",
 
   "block.rpgcoins.currency_exchange": "Currency Exchange",
+  "block.rpgcoins.coin_mint_cc": "Copper Coin Mint",
   "block.rpgcoins.coin_mint_sc": "Silver Coin Mint",
   "block.rpgcoins.coin_mint_gc": "Gold Coin Mint",
   "block.rpgcoins.coin_mint_pc": "Platinum Coin Mint",
