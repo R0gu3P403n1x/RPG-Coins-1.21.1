@@ -11,9 +11,9 @@ public enum CoinTier {
     GC("gc", "Gold Coin", 100, false, true),
     PC("pc", "Platinum Coin", 1_000, false, true),
     MC("mc", "Mithral Coin", 10_000, false, true),
-    EC("ec", "Emerald Coin", 100_000, false, true),
+    VC("vc", "Veridium Alloy Coin", 100_000, false, true),
     AC("ac", "Adamantine Coin", 1_000_000, false, true),
-    OC("oc", "Orichalcum Coin", 10_000_000, true, false);
+    OC("oc", "Orichalcum Alloy Coin", 10_000_000, true, false);
 
     private final String id;
     private final String displayName;

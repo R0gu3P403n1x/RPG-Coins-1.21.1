@@ -18,13 +18,7 @@ public final class ModBlockEntities {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CoinMintBlockEntity>> COIN_MINT_BE =
             BLOCK_ENTITIES.register("coin_mint", () -> BlockEntityType.Builder.of(
                     CoinMintBlockEntity::new,
-                    ModBlocks.COIN_MINT_SC.get(),
-                    ModBlocks.COIN_MINT_GC.get(),
-                    ModBlocks.COIN_MINT_PC.get(),
-                    ModBlocks.COIN_MINT_MC.get(),
-                    ModBlocks.COIN_MINT_EC.get(),
-                    ModBlocks.COIN_MINT_AC.get(),
-                    ModBlocks.COIN_MINT_OC.get()
+                    ModBlocks.COIN_MINT.get()
             ).build(null));
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CurrencyExchangeBlockEntity>> CURRENCY_EXCHANGE_BE =

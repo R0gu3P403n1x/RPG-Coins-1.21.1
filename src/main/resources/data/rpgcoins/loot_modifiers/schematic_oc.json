@@ -1,0 +1,10 @@
+{
+  "type": "rpgcoins:add_schematic",
+  "neoforge:conditions": [],
+  "item": "rpgcoins:star_forge_schematic",
+  "loot_tables": [
+    "minecraft:chests/end_city_treasure",
+    "minecraft:chests/bastion_treasure"
+  ],
+  "chance": 0.35
+}

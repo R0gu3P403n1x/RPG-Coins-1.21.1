@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rpgcoins:metallurgy_enabled",
+      "orichalcum_alloy": true
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:adamantine_dust" },
+    { "item": "rpgcoins:mithril_dust" },
+    { "item": "rpgcoins:mithril_dust" },
+    { "item": "rpgcoins:mithril_dust" },
+    { "item": "rpgcoins:mithril_dust" }
+  ],
+  "result": {
+    "id": "rpgcoins:orichalcum_alloy_dust",
+    "count": 9
+  }
+}

@@ -2,6 +2,7 @@ package com.phoenixalexander.rpgcoins.loot;
 
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
+import com.phoenixalexander.rpgcoins.RPGCoinsConfig;
 import com.phoenixalexander.rpgcoins.metallurgy.CoinTier;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.util.RandomSource;
@@ -19,8 +20,6 @@ public class AddCoinsLootModifier extends LootModifier {
             LootModifier.codecStart(inst).apply(inst, AddCoinsLootModifier::new)
     );
 
-    public static final double REPLACEMENT_CHANCE = 0.80;
-
     public AddCoinsLootModifier(LootItemCondition[] conditionsIn) {
         super(conditionsIn);
     }
@@ -34,6 +33,11 @@ public class AddCoinsLootModifier extends LootModifier {
     protected @NotNull ObjectArrayList<ItemStack> doApply(
             @NotNull ObjectArrayList<ItemStack> generatedLoot,
             @NotNull LootContext context) {
+        if (!RPGCoinsConfig.ENABLE_LOOT_COINS.get()) {
+            return generatedLoot;
+        }
+
+        double replacementChance = RPGCoinsConfig.LOOT_REPLACEMENT_CHANCE.get();
         RandomSource random = context.getRandom();
         ObjectArrayList<ItemStack> updatedLoot = new ObjectArrayList<>();
 
@@ -47,7 +51,7 @@ public class AddCoinsLootModifier extends LootModifier {
             int count = stack.getCount();
 
             for (int i = 0; i < count; i++) {
-                if (random.nextDouble() < REPLACEMENT_CHANCE) {
+                if (random.nextDouble() < replacementChance) {
                     ItemStack coinDrop = rollWeightedCoinStack(random, isDiamond);
                     if (!coinDrop.isEmpty()) {
                         updatedLoot.add(coinDrop);
@@ -68,7 +72,7 @@ public class AddCoinsLootModifier extends LootModifier {
     }
 
     private static ItemStack rollWeightedCoinStack(RandomSource random, boolean diamondSource) {
-        // Weighted toward lower/mid tiers in loot drops; diamonds nudge slightly higher than emeralds
+        // Weighted toward lower/mid tiers in loot drops; diamond drops nudge slightly higher than other gems
         CoinTier selectedTier = diamondSource
                 ? pickWeightedTier(random, new int[]{5, 15, 25, 25, 18, 9, 3, 0})
                 : pickWeightedTier(random, new int[]{12, 25, 30, 20, 9, 3, 1, 0});
@@ -82,7 +86,7 @@ public class AddCoinsLootModifier extends LootModifier {
         int amount = switch (selectedTier) {
             case CC, SC -> 1 + random.nextInt(5);
             case GC, PC -> 1 + random.nextInt(3);
-            case MC, EC, AC, OC -> 1;
+            case MC, VC, AC, OC -> 1;
         };
 
         return new ItemStack(coinItem, Math.min(amount, maxStack));

@@ -1,5 +1,6 @@
 package com.phoenixalexander.rpgcoins.economy;
 
+import com.phoenixalexander.rpgcoins.RPGCoinsConfig;
 import com.phoenixalexander.rpgcoins.metallurgy.CoinTier;
 import net.minecraft.world.item.ItemStack;
 
@@ -7,10 +8,13 @@ import java.util.List;
 import java.util.Map;
 
 public final class BankerExchangeService {
-    public static final double BANKER_UPWARD_COMMISSION = 0.03;
     public static final int MASTER_LEVEL = 5;
 
     private BankerExchangeService() {}
+
+    public static double getBankerUpwardCommission() {
+        return RPGCoinsConfig.BANKER_COMMISSION_RATE.get();
+    }
 
     public static int maxUnlockedTierOrdinal(int villagerLevel) {
         return switch (Math.max(1, Math.min(MASTER_LEVEL, villagerLevel))) {
@@ -23,7 +27,7 @@ public final class BankerExchangeService {
     }
 
     public static boolean canExchangeDownward(CoinTier sourceTier, int villagerLevel) {
-        if (sourceTier == null || sourceTier.nextLower() == null) {
+        if (!RPGCoinsConfig.ENABLE_BANKER.get() || sourceTier == null || sourceTier.nextLower() == null) {
             return false;
         }
         if (sourceTier == CoinTier.OC) {
@@ -33,7 +37,7 @@ public final class BankerExchangeService {
     }
 
     public static boolean canExchangeUpward(CoinTier sourceTier, int villagerLevel) {
-        if (sourceTier == null || !sourceTier.canExchangeUpward()) {
+        if (!RPGCoinsConfig.ENABLE_BANKER.get() || sourceTier == null || !sourceTier.canExchangeUpward()) {
             return false;
         }
         CoinTier targetTier = sourceTier.nextHigher();
@@ -49,7 +53,7 @@ public final class BankerExchangeService {
             return -1;
         }
         long baseRatio = targetTier.getCcValue() / sourceTier.getCcValue();
-        long costWithCommission = (long) Math.ceil(baseRatio * (1.0 + BANKER_UPWARD_COMMISSION));
+        long costWithCommission = (long) Math.ceil(baseRatio * (1.0 + getBankerUpwardCommission()));
         return (int) Math.min(Integer.MAX_VALUE, costWithCommission);
     }
 

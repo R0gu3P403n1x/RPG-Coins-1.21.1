@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rpgcoins:metallurgy_enabled"
+    }
+  ],
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "rpgcoins:platinum_ore"
+  },
+  "result": {
+    "id": "rpgcoins:platinum_ingot",
+    "count": 1
+  }
+}

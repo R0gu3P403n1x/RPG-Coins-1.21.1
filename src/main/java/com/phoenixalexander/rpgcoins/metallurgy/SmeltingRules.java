@@ -9,16 +9,20 @@ public final class SmeltingRules {
     public static boolean requiresBlastFurnaceOrBetter(MetalType metal) {
         return metal == MetalType.PLATINUM
                 || metal == MetalType.ADAMANTINE
-                || metal == MetalType.ORICHALCUM
+                || metal == MetalType.ORICHALCUM_ALLOY
                 || metal.getSmeltingTier() == MetalType.SmeltingTier.BLAST_FURNACE;
     }
 
     public static boolean requiresNetherTier(MetalType metal) {
-        return metal == MetalType.MITHRAL
+        return metal == MetalType.MITHRIL
                 || metal.getSmeltingTier() == MetalType.SmeltingTier.NETHER_TIER;
     }
 
-    public static RecipeType<?> getDustToNuggetRecipeType(DustItem dust) {
+    public static boolean canSmeltDustToNugget(DustItem dust) {
+        return false;
+    }
+
+    public static RecipeType<?> getDustToIngotRecipeType(DustItem dust) {
         if (dust.isAlloyDust()) {
             return RecipeType.BLASTING;
         }
@@ -28,7 +32,7 @@ public final class SmeltingRules {
         };
     }
 
-    public static RecipeSerializer<?> getDustToNuggetSerializer(DustItem dust) {
+    public static RecipeSerializer<?> getDustToIngotSerializer(DustItem dust) {
         if (dust.isAlloyDust()) {
             return RecipeSerializer.BLASTING_RECIPE;
         }
@@ -39,6 +43,6 @@ public final class SmeltingRules {
     }
 
     public static boolean canSmeltDustDirectlyToIngot(DustItem dust) {
-        return false;
+        return dust != null;
     }
 }

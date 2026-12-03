@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IPI",
+    "WAW",
+    "BBB"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:heavy_weighted_pressure_plate"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "W": {
+      "item": "minecraft:oak_slab"
+    },
+    "A": {
+      "item": "minecraft:anvil"
+    },
+    "B": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "id": "rpgcoins:coin_mint",
+    "count": 1
+  }
+}

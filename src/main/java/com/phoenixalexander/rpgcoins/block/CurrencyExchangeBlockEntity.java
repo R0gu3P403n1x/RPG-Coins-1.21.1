@@ -1,5 +1,6 @@
 package com.phoenixalexander.rpgcoins.block;
 
+import com.phoenixalexander.rpgcoins.RPGCoinsConfig;
 import com.phoenixalexander.rpgcoins.metallurgy.CoinTier;
 import com.phoenixalexander.rpgcoins.menu.CurrencyExchangeMenu;
 import com.phoenixalexander.rpgcoins.registry.ModBlockEntities;
@@ -23,8 +24,6 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public class CurrencyExchangeBlockEntity extends BlockEntity implements MenuProvider {
-    public static final double UPWARD_COMMISSION_RATE = 0.06;
-
     private final ItemStackHandler inventory = new ItemStackHandler(2) {
         @Override
         protected void onContentsChanged(int slot) {
@@ -81,13 +80,18 @@ public class CurrencyExchangeBlockEntity extends BlockEntity implements MenuProv
         return new CurrencyExchangeMenu(containerId, playerInventory, this);
     }
 
+    public double getUpwardCommissionRate() {
+        return RPGCoinsConfig.COMMISSION_RATE.get();
+    }
+
     public int getUpwardInputCost(CoinTier sourceTier) {
         CoinTier targetTier = sourceTier.nextHigher();
         if (targetTier == null || !sourceTier.canExchangeUpward()) {
             return -1;
         }
         long baseRatio = targetTier.getCcValue() / sourceTier.getCcValue();
-        long withCommission = (long) Math.ceil(baseRatio * (1.0 + UPWARD_COMMISSION_RATE));
+        double commission = getUpwardCommissionRate();
+        long withCommission = (long) Math.ceil(baseRatio * (1.0 + commission));
         return (int) Math.min(Integer.MAX_VALUE, withCommission);
     }
 

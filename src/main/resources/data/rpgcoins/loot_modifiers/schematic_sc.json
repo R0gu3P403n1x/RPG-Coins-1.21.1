@@ -1,0 +1,9 @@
+{
+  "type": "rpgcoins:add_schematic",
+  "neoforge:conditions": [],
+  "tier": "sc",
+  "loot_tables": [
+    "minecraft:chests/ancient_city"
+  ],
+  "chance": 0.35
+}

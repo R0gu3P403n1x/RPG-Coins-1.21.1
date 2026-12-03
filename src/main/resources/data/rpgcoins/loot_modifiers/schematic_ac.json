@@ -1,0 +1,11 @@
+{
+  "type": "rpgcoins:add_schematic",
+  "neoforge:conditions": [],
+  "tier": "ac",
+  "loot_tables": [
+    "minecraft:chests/end_city_treasure",
+    "minecraft:chests/stronghold_corridor",
+    "minecraft:chests/stronghold_library"
+  ],
+  "chance": 0.35
+}

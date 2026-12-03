@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rpgcoins:metallurgy_enabled"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "rpgcoins:veridium_alloy_nugget"
+    }
+  },
+  "result": {
+    "id": "rpgcoins:veridium_alloy_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ENE",
+    "SHS",
+    "ESE"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "S": {
+      "item": "minecraft:shulker_shell"
+    },
+    "H": {
+      "item": "minecraft:heavy_core"
+    }
+  },
+  "result": {
+    "id": "rpgcoins:star_forge",
+    "count": 1
+  }
+}

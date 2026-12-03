@@ -18,5 +18,20 @@ public final class ModPayloadHandler {
                 ConvertCurrencyPayload.STREAM_CODEC,
                 ConvertCurrencyPayload::handleOnServer
         );
+        registrar.playToServer(
+                MintCoinPayload.TYPE,
+                MintCoinPayload.STREAM_CODEC,
+                MintCoinPayload::handleOnServer
+        );
+        registrar.playToServer(
+                BankerActionPayload.TYPE,
+                BankerActionPayload.STREAM_CODEC,
+                BankerActionPayload::handleOnServer
+        );
+        registrar.playToClient(
+                OpenBankerDialoguePayload.TYPE,
+                OpenBankerDialoguePayload.STREAM_CODEC,
+                OpenBankerDialoguePayload::handleOnClient
+        );
     }
 }

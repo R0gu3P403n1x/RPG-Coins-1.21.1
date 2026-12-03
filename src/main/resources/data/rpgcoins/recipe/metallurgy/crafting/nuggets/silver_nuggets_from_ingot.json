@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rpgcoins:metallurgy_enabled"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rpgcoins:silver_ingot"
+    }
+  ],
+  "result": {
+    "id": "rpgcoins:silver_nugget",
+    "count": 9
+  }
+}

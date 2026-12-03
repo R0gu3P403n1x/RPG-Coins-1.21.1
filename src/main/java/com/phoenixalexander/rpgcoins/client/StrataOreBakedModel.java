@@ -1,6 +1,5 @@
 package com.phoenixalexander.rpgcoins.client;
 
-import com.phoenixalexander.rpgcoins.RPGCoins;
 import com.phoenixalexander.rpgcoins.block.StrataOreBlockEntity;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.RenderType;
@@ -9,7 +8,6 @@ import net.minecraft.client.resources.model.BakedModel;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.util.RandomSource;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.BlockAndTintGetter;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
@@ -28,10 +26,6 @@ public class StrataOreBakedModel extends BakedModelWrapper<BakedModel> {
 
     public StrataOreBakedModel(BakedModel originalModel) {
         super(originalModel);
-        RPGCoins.LOGGER.info(
-                "[DIAG] Constructed StrataOreBakedModel wrapping {}",
-                originalModel.getClass().getName()
-        );
     }
 
     @Override
@@ -58,42 +52,19 @@ public class StrataOreBakedModel extends BakedModelWrapper<BakedModel> {
     }
 
     @Override
-    public List<RenderType> getRenderTypes(@NotNull ItemStack itemStack, boolean fabulous) {
-        RPGCoins.LOGGER.info(
-                "[DIAG] Item getRenderTypes called for {} fabulous={}",
-                itemStack.getItem(), fabulous
-        );
-        return super.getRenderTypes(itemStack, fabulous);
-    }
-
-    @Override
     public @NotNull List<BakedQuad> getQuads(
             @Nullable BlockState state,
             @Nullable Direction side,
             @NotNull RandomSource rand,
             @NotNull ModelData extraData,
             @Nullable RenderType renderType) {
-        boolean isItem = state == null;
-        if (isItem) {
-            RPGCoins.LOGGER.info(
-                    "[DIAG] getQuads ENTERED with state==null side={} renderType={}",
-                    side, renderType
-            );
-        }
-
-        BlockState strataState;
-        if (isItem) {
+        BlockState strataState = extraData.get(STRATA_PROPERTY);
+        if (strataState == null || strataState.isAir()) {
             strataState = Blocks.STONE.defaultBlockState();
-        } else {
-            strataState = extraData.get(STRATA_PROPERTY);
-            if (strataState == null || strataState.isAir()) {
-                strataState = Blocks.STONE.defaultBlockState();
-            }
         }
 
         List<BakedQuad> combined = new ArrayList<>();
 
-        // Layer 1: Untinted stratum rock quads (tintIndex = -1 so rock never gets ore-tinted)
         BakedModel rockModel = Minecraft.getInstance().getBlockRenderer().getBlockModel(strataState);
         for (BakedQuad quad : rockModel.getQuads(strataState, side, rand, ModelData.EMPTY, renderType)) {
             combined.add(new BakedQuad(
@@ -106,16 +77,7 @@ public class StrataOreBakedModel extends BakedModelWrapper<BakedModel> {
             ));
         }
 
-        // Layer 2: Tinted ore vein overlay quads from the ore model (tintIndex = 0)
         combined.addAll(originalModel.getQuads(state, side, rand, extraData, renderType));
-
-        if (isItem) {
-            RPGCoins.LOGGER.info(
-                    "[DIAG] getQuads EXIT state==null side={} totalQuads={}",
-                    side, combined.size()
-            );
-        }
-
         return combined;
     }
 }

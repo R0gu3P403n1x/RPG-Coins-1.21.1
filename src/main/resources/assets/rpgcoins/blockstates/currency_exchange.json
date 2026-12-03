@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "rpgcoins:block/currency_exchange"
+      "model": "rpgcoins:block/machines/currency_exchange"
     }
   }
 }

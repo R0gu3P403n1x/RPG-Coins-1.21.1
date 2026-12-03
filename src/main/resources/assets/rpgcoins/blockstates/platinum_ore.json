@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "rpgcoins:block/platinum_ore"
+      "model": "rpgcoins:block/metallurgy/platinum_ore"
     }
   }
 }

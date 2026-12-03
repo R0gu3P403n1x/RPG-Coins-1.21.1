@@ -1,0 +1,9 @@
+{
+  "type": "rpgcoins:add_schematic",
+  "neoforge:conditions": [],
+  "tier": "gc",
+  "loot_tables": [
+    "minecraft:chests/end_city_treasure"
+  ],
+  "chance": 0.35
+}

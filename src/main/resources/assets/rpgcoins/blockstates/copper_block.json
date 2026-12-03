@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "rpgcoins:block/copper_block"
+      "model": "rpgcoins:block/metallurgy/copper_block"
     }
   }
 }

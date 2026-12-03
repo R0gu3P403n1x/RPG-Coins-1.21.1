@@ -1,6 +1,14 @@
 {
   "replace": false,
   "entries": [
-    "rpgcoins:add_coins"
+    "rpgcoins:add_coins",
+    "rpgcoins:schematic_cc",
+    "rpgcoins:schematic_sc",
+    "rpgcoins:schematic_gc",
+    "rpgcoins:schematic_pc",
+    "rpgcoins:schematic_mc",
+    "rpgcoins:schematic_vc",
+    "rpgcoins:schematic_ac",
+    "rpgcoins:schematic_oc"
   ]
 }

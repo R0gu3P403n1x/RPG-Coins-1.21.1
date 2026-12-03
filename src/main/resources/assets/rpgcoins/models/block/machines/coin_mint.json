@@ -1,0 +1,40 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "rpgcoins:block/mint_front",
+    "down": "rpgcoins:block/mint_bottom",
+    "up": "rpgcoins:block/mint_top",
+    "north": "rpgcoins:block/mint_front",
+    "south": "rpgcoins:block/mint_back",
+    "west": "rpgcoins:block/mint_side",
+    "east": "rpgcoins:block/mint_side",
+    "trim": "rpgcoins:block/mint_trim"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "down": { "texture": "#down", "cullface": "down" },
+        "up": { "texture": "#up", "cullface": "up" },
+        "north": { "texture": "#north", "cullface": "north" },
+        "south": { "texture": "#south", "cullface": "south" },
+        "west": { "texture": "#west", "cullface": "west" },
+        "east": { "texture": "#east", "cullface": "east" }
+      }
+    },
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "down": { "texture": "#trim", "cullface": "down", "tintindex": 0 },
+        "up": { "texture": "#trim", "cullface": "up", "tintindex": 0 },
+        "north": { "texture": "#trim", "cullface": "north", "tintindex": 0 },
+        "south": { "texture": "#trim", "cullface": "south", "tintindex": 0 },
+        "west": { "texture": "#trim", "cullface": "west", "tintindex": 0 },
+        "east": { "texture": "#trim", "cullface": "east", "tintindex": 0 }
+      }
+    }
+  ]
+}

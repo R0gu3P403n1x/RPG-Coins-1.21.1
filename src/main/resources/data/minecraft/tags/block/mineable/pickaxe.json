@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "rpgcoins:silver_ore",
+    "rpgcoins:platinum_ore",
+    "rpgcoins:mithril_ore",
+    "rpgcoins:adamantine_ore",
+    "rpgcoins:copper_block",
+    "rpgcoins:silver_block",
+    "rpgcoins:gold_block",
+    "rpgcoins:platinum_block",
+    "rpgcoins:mithril_block",
+    "rpgcoins:adamantine_block",
+    "rpgcoins:orichalcum_alloy_block",
+    "rpgcoins:coin_mint"
+  ]
+}

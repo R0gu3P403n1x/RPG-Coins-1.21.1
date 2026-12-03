@@ -1,0 +1,10 @@
+{
+  "type": "rpgcoins:add_schematic",
+  "neoforge:conditions": [],
+  "tier": "mc",
+  "loot_tables": [
+    "minecraft:chests/trial_chambers/reward",
+    "minecraft:chests/trial_chambers/reward_ominous"
+  ],
+  "chance": 0.35
+}

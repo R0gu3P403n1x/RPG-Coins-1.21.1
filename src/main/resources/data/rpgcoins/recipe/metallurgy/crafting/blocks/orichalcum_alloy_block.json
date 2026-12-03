@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rpgcoins:metallurgy_enabled",
+      "orichalcum_alloy": true
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "rpgcoins:orichalcum_alloy_ingot"
+    }
+  },
+  "result": {
+    "id": "rpgcoins:orichalcum_alloy_block",
+    "count": 1
+  }
+}

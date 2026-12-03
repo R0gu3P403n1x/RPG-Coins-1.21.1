@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rpgcoins:metallurgy_enabled"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "ingredient": {
+    "item": "rpgcoins:silver_ore"
+  },
+  "result": {
+    "id": "rpgcoins:silver_ingot",
+    "count": 1
+  }
+}

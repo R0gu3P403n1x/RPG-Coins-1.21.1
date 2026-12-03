@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "rpgcoins:block/adamantine_block"
+      "model": "rpgcoins:block/metallurgy/adamantine_block"
     }
   }
 }

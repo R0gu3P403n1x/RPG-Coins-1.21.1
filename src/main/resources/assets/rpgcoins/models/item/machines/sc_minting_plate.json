@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "rpgcoins:item/coin_mint_base",
+    "layer1": "rpgcoins:item/coin_mint_trim",
+    "layer2": "rpgcoins:item/coin_mint_gems"
+  }
+}

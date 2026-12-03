@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rpgcoins:metallurgy_enabled"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rpgcoins:mithril_ingot"
+    }
+  ],
+  "result": {
+    "id": "rpgcoins:mithril_nugget",
+    "count": 9
+  }
+}

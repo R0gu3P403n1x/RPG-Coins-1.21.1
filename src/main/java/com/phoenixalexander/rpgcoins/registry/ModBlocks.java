@@ -4,7 +4,6 @@ import com.phoenixalexander.rpgcoins.RPGCoins;
 import com.phoenixalexander.rpgcoins.block.CoinMintBlock;
 import com.phoenixalexander.rpgcoins.block.CurrencyExchangeBlock;
 import com.phoenixalexander.rpgcoins.block.StrataOreBlock;
-import com.phoenixalexander.rpgcoins.metallurgy.CoinTier;
 import com.phoenixalexander.rpgcoins.metallurgy.MetalType;
 import com.phoenixalexander.rpgcoins.metallurgy.OreType;
 import net.minecraft.world.level.block.Block;
@@ -26,18 +25,15 @@ public final class ModBlocks {
 
     public static final DeferredBlock<Block> CURRENCY_EXCHANGE = BLOCKS.register("currency_exchange",
             () -> new CurrencyExchangeBlock(BlockBehaviour.Properties.of()
-                    .strength(3.5F, 6.0F)
+                    .strength(-1.0F, 3600000.0F)
+                    .sound(SoundType.METAL)
+                    .noLootTable()));
+
+    public static final DeferredBlock<Block> COIN_MINT = BLOCKS.register("coin_mint",
+            () -> new CoinMintBlock(BlockBehaviour.Properties.of()
+                    .strength(4.0F, 6.0F)
                     .sound(SoundType.METAL)
                     .requiresCorrectToolForDrops()));
-
-    public static final DeferredBlock<Block> COIN_MINT_CC = registerMintBlock("coin_mint_cc", CoinTier.CC);
-    public static final DeferredBlock<Block> COIN_MINT_SC = registerMintBlock("coin_mint_sc", CoinTier.SC);
-    public static final DeferredBlock<Block> COIN_MINT_GC = registerMintBlock("coin_mint_gc", CoinTier.GC);
-    public static final DeferredBlock<Block> COIN_MINT_PC = registerMintBlock("coin_mint_pc", CoinTier.PC);
-    public static final DeferredBlock<Block> COIN_MINT_MC = registerMintBlock("coin_mint_mc", CoinTier.MC);
-    public static final DeferredBlock<Block> COIN_MINT_EC = registerMintBlock("coin_mint_ec", CoinTier.EC);
-    public static final DeferredBlock<Block> COIN_MINT_AC = registerMintBlock("coin_mint_ac", CoinTier.AC);
-    public static final DeferredBlock<Block> COIN_MINT_OC = registerMintBlock("coin_mint_oc", CoinTier.OC);
 
     static {
         for (OreType ore : OreType.values()) {
@@ -59,12 +55,5 @@ public final class ModBlocks {
                             .requiresCorrectToolForDrops()));
             METAL_BLOCKS.put(metal, storageBlock);
         }
-    }
-
-    private static DeferredBlock<Block> registerMintBlock(String name, CoinTier mintedTier) {
-        return BLOCKS.register(name, () -> new CoinMintBlock(BlockBehaviour.Properties.of()
-                .strength(4.0F, 6.0F)
-                .sound(SoundType.METAL)
-                .requiresCorrectToolForDrops(), mintedTier));
     }
 }

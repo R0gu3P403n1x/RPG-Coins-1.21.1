@@ -1,0 +1,11 @@
+{
+  "type": "rpgcoins:add_schematic",
+  "neoforge:conditions": [],
+  "tier": "vc",
+  "loot_tables": [
+    "minecraft:chests/nether_bridge",
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/bastion_other"
+  ],
+  "chance": 0.35
+}

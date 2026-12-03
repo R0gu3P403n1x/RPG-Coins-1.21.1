@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "rpgcoins:metallurgy_enabled",
+      "orichalcum_alloy": true
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rpgcoins:orichalcum_alloy_block"
+    }
+  ],
+  "result": {
+    "id": "rpgcoins:orichalcum_alloy_ingot",
+    "count": 9
+  }
+}

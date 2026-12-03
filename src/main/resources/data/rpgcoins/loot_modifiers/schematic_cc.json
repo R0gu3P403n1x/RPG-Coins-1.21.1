@@ -1,0 +1,11 @@
+{
+  "type": "rpgcoins:add_schematic",
+  "neoforge:conditions": [],
+  "tier": "cc",
+  "loot_tables": [
+    "minecraft:chests/buried_treasure",
+    "minecraft:chests/shipwreck_treasure",
+    "minecraft:chests/underwater_ruin_big"
+  ],
+  "chance": 0.35
+}

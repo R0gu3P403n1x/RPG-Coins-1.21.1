@@ -3,7 +3,7 @@ package com.phoenixalexander.rpgcoins.metallurgy;
 public enum OreType {
     SILVER("silver", MetalType.SILVER, DimensionAffinity.OVERWORLD),
     PLATINUM("platinum", MetalType.PLATINUM, DimensionAffinity.OVERWORLD),
-    MITHRAL("mithral", MetalType.MITHRAL, DimensionAffinity.NETHER),
+    MITHRIL("mithril", MetalType.MITHRIL, DimensionAffinity.NETHER),
     ADAMANTINE("adamantine", MetalType.ADAMANTINE, DimensionAffinity.END);
 
     private final String id;

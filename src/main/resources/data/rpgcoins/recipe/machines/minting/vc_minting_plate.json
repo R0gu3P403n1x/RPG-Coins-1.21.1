@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CIC",
+    "IMI",
+    "CIC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:echo_shard"
+    },
+    "I": {
+      "item": "rpgcoins:veridium_alloy_ingot"
+    },
+    "M": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "id": "rpgcoins:vc_minting_plate",
+    "count": 1
+  }
+}
